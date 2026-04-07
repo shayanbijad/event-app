@@ -1,0 +1,6 @@
+events.db\nevents.db-wal\nevents.db-shm\nnode_modules/\ndist/\n__pycache__/\n*.pyc\n.env\n.venv/
+
+__pycache__/
+*.pyc
+events.db*
+.env
